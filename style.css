@@ -1,0 +1,159 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    background-image: url('img/grain.png'), url('img/bg.jpg');
+    background-size: auto, cover;
+    background-position: 0 0, center center;
+    background-repeat: repeat, no-repeat;
+    background-attachment: scroll, fixed;
+    min-height: 100vh;
+    width: 100%;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+/* Container for content */
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 640px;
+    height: 494px;
+    padding: 2rem;
+    color: white;
+    text-align: center;
+    background-image: url('img/content-bubble.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0 auto;
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, 0);
+    backdrop-filter: blur(128px);
+    -webkit-backdrop-filter: blur(128px); /* Safari support */
+}
+
+/* Speech bubble positioning */
+.speech-bubble {
+    position: absolute;
+    left: -110px;
+    top: -80px;
+    width: 825px;
+}
+
+/* Image holder */
+.image-holder {
+    position: absolute;
+    left: 134px;
+    top: 104px;
+    width: 392px;
+    height: 190px;
+    background: linear-gradient(180deg, #F5F6F9 0%, #D4DDF8 100%);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Lottie stars background container */
+#lottie-stars-background {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Lottie animation container */
+#lottie-animation {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    z-index: 2;
+}
+
+/* Button container */
+.button-container {
+    position: absolute;
+    left: 134px;
+    top: 310px;
+    width: 393px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+/* Tab button styling */
+.tab-button {
+    flex: 1;
+    max-height: 100%;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+p {
+    font-size: 1.25rem;
+    font-weight: 300;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    body {
+        background-attachment: scroll; /* Better performance on mobile */
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    p {
+        font-size: 1rem;
+    }
+    
+    .container {
+        padding: 1rem;
+        width: 90%;
+        max-width: 640px;
+        height: auto;
+        min-height: 494px;
+    }
+}
+
+/* Additional responsive breakpoints */
+@media (max-width: 480px) {
+    .container {
+        width: 95%;
+        padding: 0.75rem;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+    
+    p {
+        font-size: 0.9rem;
+    }
+}
